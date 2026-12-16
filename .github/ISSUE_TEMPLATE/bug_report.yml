@@ -1,0 +1,63 @@
+# A patch breaks the moment either side updates or another mod edits the same legendary
+# records, so the form asks for the versions of LEO and Power Armor to the People and for
+# the load order before anything else.
+
+name: Bug report
+description: A legendary that vanishes, a missing recipe, a crash or another problem with Power Armor to the People - LEO Patch
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead. Name the legendary effect and the armor piece, and say whether it came from a drop, a recipe or a removed mod.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Patch version
+      description: The version of the file you downloaded from Nexus Mods.
+      placeholder: "1.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: files
+    attributes:
+      label: Plugins
+      multiple: true
+      options:
+        - Power Armor to the People - LEO Patch.esp
+        - Power Armor to the People - LEO Patch - FH.esp
+    validations:
+      required: true
+  - type: input
+    id: master-versions
+    attributes:
+      label: LEO and Power Armor to the People versions
+      description: The versions your mod manager shows for Legendary Effect Overhaul and Power Armor to the People.
+      placeholder: LEO 2.1.4, Power Armor to the People 2.15.1
+    validations:
+      required: true
+  - type: dropdown
+    id: game
+    attributes:
+      label: Fallout 4 version
+      options:
+        - Old-gen
+        - Next-Gen
+        - Anniversary
+    validations:
+      required: true
+  - type: textarea
+    id: load-order
+    attributes:
+      label: Load order
+      description: Your plugins in load order, for example from `plugins.txt` or the Plugins tab of your mod manager. Say whether the problem stays with only LEO, Power Armor to the People and this patch.
+    validations:
+      required: true
+  - type: textarea
+    id: crash-log
+    attributes:
+      label: Crash log
+      description: For a crash, attach the newest crash log from Buffout 4, found in `Documents\My Games\Fallout4\F4SE`.
