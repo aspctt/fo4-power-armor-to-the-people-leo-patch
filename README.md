@@ -1,7 +1,7 @@
 # <p align=center style="text-align: center;"> Power Armor to the People - LEO Patch </p>
 
 <p align="center" style="text-align: center;">
-	<img alt="Version" src="https://img.shields.io/badge/Version-1.3-orange">
+	<img alt="Version" src="https://img.shields.io/badge/Version-1.3.0-orange">
 	<img alt="Available for" src="https://img.shields.io/badge/Available_for-Old--Gen_|_Next--Gen_|_Anniversary-blue">
 	<img alt="License" src="https://img.shields.io/badge/License-Custom-red">
 </p>
@@ -49,7 +49,7 @@ The Far Harbor patch has to load after `Power Armor to the People - Far Harbor.e
 
 The `Mod` folder holds the two plugins, laid out like the game's `Data` folder. Copy them into `Data`, or link the folder into Mod Organizer 2 as a mod, to play the current state. A release zips each plugin on its own, as `Power Armor to the People - LEO Patch.zip` and `Power Armor to the People - LEO Patch - FH.zip`. There are no loose files, so there is no BA2 archive.
 
-`Mod` matches 1.3, and the [changelog](./CHANGELOG.md) lists every release since 1.0.
+`Mod` matches 1.3.0, and the [changelog](./CHANGELOG.md) lists every release since 1.0.0.
 
 ## Licensing
 

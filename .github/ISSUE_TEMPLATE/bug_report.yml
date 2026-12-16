@@ -18,7 +18,7 @@ body:
     attributes:
       label: Patch version
       description: The version of the file you downloaded from Nexus Mods.
-      placeholder: "1.3"
+      placeholder: "1.3.0"
     validations:
       required: true
   - type: dropdown

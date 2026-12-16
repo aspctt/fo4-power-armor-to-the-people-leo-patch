@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.3] - 2026-06-27
+## [1.3.0] - 2026-06-27
 
 ### Added
 
@@ -16,7 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Every Power Armor to the People legendary is power armor only again, as in 1.2, so the patch makes no balance changes of its own; armor you already have keeps its effects
+- Every Power Armor to the People legendary is power armor only again, as in 1.2.0, so the patch makes no balance changes of its own; armor you already have keeps its effects
 
 ### Fixed
 
@@ -28,13 +28,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Some legendaries go on regular armor again, since they suit it as well
 
-## [1.2] - 2025-02-18
+## [1.2.0] - 2025-02-18
 
 ### Changed
 
 - Every Power Armor to the People legendary goes on power armor only
 
-## [1.1] - 2025-02-18
+## [1.1.0] - 2025-02-18
 
 ### Added
 
@@ -49,7 +49,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Power Armor to the People legendaries showing at the top of the list
 
-## [1.0] - 2025-02-12
+## [1.0.0] - 2025-02-12
 
 First release.
 
