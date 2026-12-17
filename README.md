@@ -15,12 +15,15 @@
 
 Power Armor to the People - LEO Patch makes the legendary effects from Power Armor to the People work with Legendary Effect Overhaul (LEO). LEO lets you take a legendary effect off one piece of armor and put it on another, and hands the effect back as a loose mod when you take it off. Power Armor to the People's legendaries have no loose mods, so taking one off with LEO deleted it for good. The patch gives each of them a loose mod and a recipe, and tags them `[PAttP]` so you can tell them apart from LEO's own.
 
+This is the final update. Power Armor to the People's author, skiesbleed, has quit modding, so there is nothing new for the patch to follow. If they return and update Power Armor to the People, the patch will get updates again.
+
 ## Features
 
 * **A loose mod for every Power Armor to the People legendary**, 53 records in all, so taking one off with LEO puts it in your inventory.
-* **Recipes for 48 of them**, at 6 Legendary Microchips each with Armorer rank 3 and Legendary Specialist 3, the same as LEO's top tier. LEO's recipe settings switch them on and off along with its own. Hardening comes as one record per armor piece, and only the torso one has a recipe.
+* **A recipe for each of them**, at 6 Legendary Microchips each with Armorer rank 3 and Legendary Specialist 3, the same as LEO's top tier. LEO's recipe settings switch them on and off along with its own. Hardening comes as one record per armor piece, and each shows only on matching pieces. Both arms share one list, as do both legs, so pick the side by name.
 * **Power armor only**: they go on power armor and nothing else, as in Power Armor to the People itself.
-* **LEO's slots and names**: each legendary gets the attach slots LEO gives its own, for scrapping and for extra legendary effects. Names read `L1: Efficient [PAttP]`, and editor IDs follow LEO's scheme.
+* **LEO's slots and names**: each legendary gets the attach slots LEO gives its own, for scrapping and for extra legendary effects, and drops the unscrappable keyword as LEO's do. Names read `L1: Efficient [PAttP]`, and editor IDs follow LEO's scheme.
+* **Low Weight and Almost Unbreakable**: both mods edit these two vanilla legendaries. The patch keeps LEO's versions, loose mods and recipes included, and adds the keyword Power Armor to the People looks for.
 * **An optional Far Harbor patch**. LEO and Power Armor to the People both edit the six Far Harbor legendaries, and whichever loads last throws away the other's changes. The Far Harbor patch carries both.
 * **Light plugins**: both are flagged as ESL, so neither takes a load order slot.
 
@@ -43,13 +46,13 @@ Power Armor to the People - LEO Patch.esp
 Power Armor to the People - LEO Patch - FH.esp
 ```
 
-The Far Harbor patch has to load after `Power Armor to the People - Far Harbor.esp`. That plugin is not one of its masters, so only the load order puts the patch after it.
+The Far Harbor patch has `Power Armor to the People - Far Harbor.esp` as a master, so mod managers sort it after that plugin.
 
 ## Working From Source
 
 The `Mod` folder holds the two plugins, laid out like the game's `Data` folder. Copy them into `Data`, or link the folder into Mod Organizer 2 as a mod, to play the current state. A release zips each plugin on its own, as `Power Armor to the People - LEO Patch.zip` and `Power Armor to the People - LEO Patch - FH.zip`. There are no loose files, so there is no BA2 archive.
 
-`Mod` matches 1.3.0, and the [changelog](./CHANGELOG.md) lists every release since 1.0.0.
+`Mod` is 1.3.0 plus the changes under Unreleased in the [changelog](./CHANGELOG.md), which lists every release since 1.0.0.
 
 ## Licensing
 
