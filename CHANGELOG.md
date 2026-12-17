@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Recipes for the other five Hardening pieces: left leg, right leg, left arm, right arm and helm
+
+### Changed
+
+- Each Hardening piece is named after its armor piece and shows only on matching pieces; both arms share one list, as do both legs
+- The Far Harbor patch now has `Power Armor to the People - Far Harbor.esp` as a master, so it always loads after it
+- Built against LEO 2.1.4
+
+### Fixed
+
+- Low Weight and Almost Unbreakable disappearing when taken off with LEO, since Power Armor to the People edits them too
+- The unscrappable keyword on every legendary, which LEO removes from its own
+- An extra +2 energy resistance on the six Far Harbor legendaries
+
 ## [1.3.0] - 2026-06-27
 
 ### Added
